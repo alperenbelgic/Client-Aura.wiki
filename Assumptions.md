@@ -1,0 +1,1 @@
+* It is supposed that Survey texts, questions and choices will not be changed after a survey instance created. In the future plan, those definitions will be versioned after each change, so the assumption will be actualised. #6
